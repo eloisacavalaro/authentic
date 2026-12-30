@@ -1,6 +1,6 @@
 # 🛍️ AUTHENTIC — Men's Wear
 
-E-commerce full stack de moda masculina desenvolvido com foco em uma experiência de compra completa, desde a visualização dos produtos até a realização do pedido.
+E-commerce full stack desenvolvido de forma independente para um **negócio real de moda masculina**, reunindo a experiência de compra completa — da visualização dos produtos ao pedido e pagamento — e a gestão da loja em um único sistema.
 
 🌐 **Aplicação online:** https://authentic-f8nd.onrender.com
 
@@ -8,9 +8,9 @@ E-commerce full stack de moda masculina desenvolvido com foco em uma experiênci
 
 ## 📌 Sobre o projeto
 
-O **AUTHENTIC** é uma aplicação web full stack desenvolvida para simular o funcionamento de uma loja virtual completa.
+O **AUTHENTIC** é a loja virtual de um negócio real, desenvolvida e publicada online de forma independente.
 
-O sistema possui uma área voltada ao cliente e um painel administrativo para gerenciamento da loja.
+O sistema possui uma área voltada ao cliente e um painel administrativo de acesso restrito para a gestão completa da loja.
 
 ---
 
@@ -31,8 +31,9 @@ O sistema possui uma área voltada ao cliente e um painel administrativo para ge
 
 - Cadastro e gerenciamento de produtos
 - Upload de imagens
-- Controle de estoque
+- Controle de compras e estoque, com alertas de itens acabando
 - Gerenciamento de pedidos
+- Acompanhamento de faturamento, despesas, lucro e ticket médio
 - Controle de acesso administrativo
 
 ---
@@ -87,6 +88,6 @@ A aplicação está publicada online utilizando serviços de hospedagem em nuvem
 
 Desenvolvido por **Eloisa Cavalaro**
 
-Estudante de Engenharia da Computação.
+Estudante de Engenharia da Computação (5º período) na Universidade Católica de Petrópolis.
 
-[GitHub](https://github.com/eloisacavalaro)
+[GitHub](https://github.com/eloisacavalaro) · [E-mail](mailto:eloisa.cavalaro@gmail.com)
